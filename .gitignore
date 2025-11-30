@@ -1,0 +1,12 @@
+target/
+.git/
+.netbeans/
+build/
+dist/
+nbproject/
+.idea/
+*.class
+*.jar
+*.log
+.DS_Store
+*.iml
